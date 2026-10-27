@@ -8,6 +8,7 @@ Each entry links to its pull request and to a full write-up with more screenshot
 
 | Release | What changed | PRs | Write-up |
 |---|---|---|---|
+| [New logo](#new-logo) | Overlap mark, two-tone wordmark, favicon and app icons | #29 | this page |
 | [Bell and Ctrl+K polish](#bell-and-ctrlk-polish) | Notification panel opens on screen, grouped, with icons; palette scrolls, ranks and highlights | #28 | this page |
 | [Review fixes + Level 3 merged](#review-fixes-and-level-3) | Approvals hardened, Jira hosts limited, GitHub/Jira import and matcher auto-tune shipped | #27 | [PHASE-LEVEL3.md](Level-3-Integrations) |
 | [Phase 4: search, settings, exports](#phase-4-search-settings-exports-onboarding) | Ctrl+K palette, Settings page, CSV exports, Getting Started checklist | #24 | [KIRO-NOTES.md](Kiro-Notes) |
@@ -24,6 +25,31 @@ Each entry links to its pull request and to a full write-up with more screenshot
 | [Modern redesign](#modern-redesign) | Neutral theme, one accent colour, light mode that works everywhere | #2, #4 | [REDESIGN.md](Modern-Redesign) |
 | Security | Login on every endpoint, rate limiting, row-level security on every table | #1, #3 | [README](https://github.com/7YMERA/taskmatch-2.0#old-vs-new-at-a-glance) |
 | [First revamp vs the FYP](#first-revamp-vs-the-fyp) | Login, landing and dashboard against the original project | — | below |
+
+---
+
+## New logo
+
+TaskMatch finally has a logo of its own. The old one was a placeholder: a dot and a square on a
+purple tile. Four concepts were drawn (Spark Check, Overlap, Match Graph, Magnet) and **Overlap**
+was picked.
+
+![The four concepts](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/logo/concepts.png)
+
+- **The mark.** The person (indigo circle) meets the task (green tile), and the glowing amber
+  overlap is the match. It uses fixed colours, so it looks the same on light and dark.
+- **The wordmark.** **Task**Match, with "Match" in an indigo-to-violet gradient. Light mode uses
+  darker ends so the text keeps its contrast.
+- **Icons.** New favicon (16/32/48 px), a sharp SVG browser icon and a home-screen icon for phones.
+- One shared `Logo` component, so the sidebar, landing page, sign-in pages and footer all changed together.
+
+| Before | After |
+|---|---|
+| ![Sidebar before, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/logo/before-sidebar-dark.png) | ![Sidebar after, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/logo/after-sidebar-dark.png) |
+| ![Sidebar before, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/logo/before-sidebar-light.png) | ![Sidebar after, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/logo/after-sidebar-light.png) |
+| ![Landing before, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/logo/before-landing-dark.png) | ![Landing after, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/logo/after-landing-dark.png) |
+| ![Sign in before, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/logo/before-login-light.png) | ![Sign in after, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/logo/after-login-light.png) |
+| ![Sign in before, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/logo/before-login-dark.png) | ![Sign in after, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/logo/after-login-dark.png) |
 
 ---
 
