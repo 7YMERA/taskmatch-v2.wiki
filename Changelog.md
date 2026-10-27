@@ -12,6 +12,7 @@ today's app, in light and dark.
 
 | Release | What changed | PRs | Write-up |
 |---|---|---|---|
+| [API on Vercel](#api-on-vercel) | The API moves from Render into the site's Vercel project, under `/api`: no 50-second wake-up | #31 | this page |
 | [New logo](#new-logo) | Overlap mark, two-tone wordmark, favicon and app icons | #29 | this page |
 | [Bell and Ctrl+K polish](#bell-and-ctrlk-polish) | Notification panel opens on screen, grouped, with icons; palette scrolls, ranks and highlights | #28 | this page |
 | [Review fixes + Level 3 merged](#review-fixes-and-level-3) | Approvals hardened, Jira hosts limited, GitHub/Jira import and matcher auto-tune shipped | #27 | [Level 3 Integrations](Level-3-Integrations) |
@@ -29,6 +30,29 @@ today's app, in light and dark.
 | [Modern redesign](#modern-redesign) | Neutral theme, one accent colour, light mode that works everywhere | #2, #4 | [Modern Redesign](Modern-Redesign) |
 | Security | Login on every endpoint, rate limiting, row-level security on every table | #1, #3 | [README](https://github.com/7YMERA/taskmatch-2.0#old-vs-new-at-a-glance) |
 | [v1 vs today](#v1-vs-today) | The original project's main pages next to today's app | — | [[v1 vs Now|v1-vs-Now]] |
+
+---
+
+## API on Vercel
+
+**PR #31.** The API used to live on Render's free plan, which goes to sleep after a quiet spell, so the
+first visit after a break waited about 50 seconds for it to wake up. It now runs in the **same Vercel
+project as the site**, using Vercel Services: the site is at `/` and the API at `/api` on the same domain.
+
+| | v1 (FYP) | Now |
+|---|---|---|
+| Where the API runs | Render free web service, separate domain | Vercel, same project and domain as the site (`/api`) |
+| First request after a quiet spell | About 50 s while Render wakes up | A second or two |
+| Cross-site (CORS) setup in production | Needed, the site and API are on different domains | Not needed, one domain |
+| Settings | Split between Render and Vercel | One Vercel project |
+
+How it works: a `vercel.json` at the repo root declares two services, `web` (`taskmatch/`) and `api`
+(`taskmatch-api/`, FastAPI), and sends `/api/...` to the API. Vercel passes the full path through, so
+`StripApiPrefix` in `main.py` drops the `/api` and every route keeps its name on Render, locally and on
+Vercel; the interactive docs work at `/api/docs`. The rate limiter reads each visitor's IP from
+Vercel's own `x-real-ip` header (only on Vercel, where it can't be forged).
+
+No UI change, so no screenshots. Render stays as a fallback host until the switch-over is confirmed.
 
 ---
 
