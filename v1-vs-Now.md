@@ -63,6 +63,14 @@ Both were built from source and run on the same demo team, so the data matches a
 |---|---|---|
 | ![People (v1: Students), v1](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/people-dark.png) | ![People (v1: Students), today dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/now/people-dark.png) | ![People (v1: Students), today light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/now/people-light.png) |
 
+### Find a match (new in v2)
+
+v1 only ranked people from inside one task. Now there is a page for it, linked from the sidebar.
+
+| Today, dark | Today, light |
+|---|---|
+| ![Find a match, today dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/now/find-a-match-dark.png) | ![Find a match, today light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/now/find-a-match-light.png) |
+
 ### Person detail
 
 | v1 (FYP) | Today, dark | Today, light |

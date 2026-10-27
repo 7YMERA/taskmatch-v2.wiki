@@ -12,6 +12,7 @@ today's app, in light and dark.
 
 | Release | What changed | PRs | Write-up |
 |---|---|---|---|
+| [People page and Find a match](#people-page-and-find-a-match) | Students becomes People at `/people`; Find a match gets its own page and a sidebar entry | #33 | this page |
 | [API on Vercel](#api-on-vercel) | The API moves from Render into the site's Vercel project, under `/api`: no 50-second wake-up | #31 | this page |
 | [New logo](#new-logo) | Overlap mark, two-tone wordmark, favicon and app icons | #29 | this page |
 | [Bell and Ctrl+K polish](#bell-and-ctrlk-polish) | Notification panel opens on screen, grouped, with icons; palette scrolls, ranks and highlights | #28 | this page |
@@ -30,6 +31,41 @@ today's app, in light and dark.
 | [Modern redesign](#modern-redesign) | Neutral theme, one accent colour, light mode that works everywhere | #2, #4 | [Modern Redesign](Modern-Redesign) |
 | Security | Login on every endpoint, rate limiting, row-level security on every table | #1, #3 | [README](https://github.com/7YMERA/taskmatch-2.0#old-vs-new-at-a-glance) |
 | [v1 vs today](#v1-vs-today) | The original project's main pages next to today's app | — | [[v1 vs Now|v1-vs-Now]] |
+
+---
+
+## People page and Find a match
+
+**PR #33.** The owner couldn't find **Find a match**, the feature that gives TaskMatch its name. It
+was the fifth of five tabs on the People page, after Roster, Cards, Skills matrix and Team insights,
+and on a narrower window the tab row ran off the edge of the screen. The page also still lived at
+`/students`, a name left over from the FYP.
+
+- **Find a match has its own page** at `/match`, with an entry in the sidebar right under People,
+  a button at the top of People, and a Ctrl+K action. A short three-step strip explains it: say
+  what the work needs, see who fits, choose someone.
+- **`/students` is now `/people`** (and `/people/<id>` for a profile). Old bookmarks and shared
+  links redirect, including the old `?view=find` tab link, which now opens Find a match.
+- **Start from a skill or a task.** "Find people" in Team insights opens Find a match with that
+  skill picked, and `/match?task=<id>` starts from an open task.
+- **The view tabs no longer run off-screen.** They come first, never wrap mid-label, and scroll
+  sideways on a phone.
+- **Wording follows the page name**: "Add person", "New person", "Nobody in this group" instead
+  of "student". The database table is still called `students`, so nothing needs migrating.
+
+| v1 (FYP) | Now, light | Now, dark |
+|---|---|---|
+| ![Students, v1](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/people-dark.png) | ![People, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-page/after-people-light.png) | ![People, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-page/after-people-dark.png) |
+
+v1 had no page for this. A leader could only see a ranked list from inside one task. Now it has a page of its own:
+
+| Find a match, light | Find a match, dark |
+|---|---|
+| ![Find a match, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-page/after-match-light.png) | ![Find a match, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-page/after-match-dark.png) |
+
+On a phone the tabs scroll sideways instead of running off the edge:
+
+![People on a phone](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-page/after-people-mobile-light.png)
 
 ---
 
