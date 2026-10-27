@@ -1,5 +1,7 @@
 # TaskMatch 2.0: Phase 1b, Tasks and People pages (before / after)
 
+> **Before = v1**, the original Final Year Project ([taskmatch-git](https://github.com/7YMERA/taskmatch-git)), run on demo data with the same mock harness. v1 only had a dark theme, so light-mode rows compare against v1's dark screens. The full side-by-side is on [[v1 vs Now|v1-vs-Now]].
+
 Phase 1b of the feature overhaul. The Tasks and People pages used to be long, flat lists with a
 few dropdowns. They are now working tools: find anything in a couple of keystrokes, see work as a
 list, a board or a calendar, act on many tasks at once, and answer "who knows X and has room?"
@@ -43,14 +45,14 @@ No database or API changes were needed.
 
 ## Screens
 
-All screenshots use the same seeded demo data, at 1440×900.
+All screenshots use seeded demo data, at 1440×900.
 
 ### Tasks: list with bulk actions
 
-| | Before | After |
+| | v1 (FYP) | After |
 |---|---|---|
-| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1b/before-tasks-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1b/after-tasks-dark.png) |
-| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1b/before-tasks-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1b/after-tasks-light.png) |
+| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/tasks-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1b/after-tasks-dark.png) |
+| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/tasks-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1b/after-tasks-light.png) |
 
 ### Tasks: board (new)
 
@@ -69,10 +71,10 @@ All screenshots use the same seeded demo data, at 1440×900.
 The after shot is filtered to people who know one skill at Intermediate or above and still have
 room, sorted by most available.
 
-| | Before | After |
+| | v1 (FYP) | After |
 |---|---|---|
-| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1b/before-students-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1b/after-students-dark.png) |
-| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1b/before-students-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1b/after-students-light.png) |
+| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/people-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1b/after-students-dark.png) |
+| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/people-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1b/after-students-light.png) |
 
 ### People: skills matrix (new)
 
@@ -82,9 +84,8 @@ room, sorted by most available.
 
 ## How the screenshots were made
 
-Both versions (`main` before this change, and this branch) were built and run locally with
-Playwright against the same mocked Supabase and API data, so the before and after shots show
-identical tasks and people.
+Both versions (v1, and this branch) were built and run locally with Playwright against mocked
+Supabase and API data, so no real data was used.
 
 ## Known limits
 

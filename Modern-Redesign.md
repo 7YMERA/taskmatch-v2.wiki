@@ -1,10 +1,11 @@
 # TaskMatch 2.0 — Modern redesign (before / after)
 
+> **Before = v1**, the original Final Year Project ([taskmatch-git](https://github.com/7YMERA/taskmatch-git)), run on demo data with the same mock harness. v1 only had a dark theme, so light-mode rows compare against v1's dark screens. The full side-by-side is on [[v1 vs Now|v1-vs-Now]].
+
 This document records the October 2026 redesign of TaskMatch, page by page, in
-both light and dark mode. Every "before" screenshot is the app at commit
-`803b489`, and every "after" screenshot is the app on the `modern-redesign`
-branch. Both sets were taken against the same live data, at the same 1440×900
-window size.
+both light and dark mode. Every "before" screenshot is v1, the original Final Year Project, and every
+"after" screenshot is the app on the `modern-redesign` branch, both at 1440×900.
+v1 forced a dark background on every page, so it has no light-mode shots.
 
 ## Why
 
@@ -78,88 +79,80 @@ Each row shows **before** on the left and **after** on the right.
 
 ### Landing
 
-| | Before | After |
+| | v1 (FYP) | After |
 |---|---|---|
-| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/before-landing-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-landing-dark.png) |
-| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/before-landing-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-landing-light.png) |
+| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/landing-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-landing-dark.png) |
+| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/landing-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-landing-light.png) |
 
 ### Sign in
 
-| | Before | After |
+| | v1 (FYP) | After |
 |---|---|---|
-| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/before-login-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-login-dark.png) |
-| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/before-login-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-login-light.png) |
+| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/login-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-login-dark.png) |
+| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/login-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-login-light.png) |
 
 ### Sign up
 
-In the "before" light-mode shot, the labels and helper text are invisible.
-
-| | Before | After |
+| | v1 (FYP) | After |
 |---|---|---|
-| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/before-signup-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-signup-dark.png) |
-| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/before-signup-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-signup-light.png) |
+| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/signup-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-signup-dark.png) |
+| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/signup-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-signup-light.png) |
 
 ### Dashboard
 
-In the "before" light-mode shot, the chart legends, subtitles and counts are
-missing.
-
-| | Before | After |
+| | v1 (FYP) | After |
 |---|---|---|
-| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/before-dashboard-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-dashboard-dark.png) |
-| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/before-dashboard-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-dashboard-light.png) |
+| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/dashboard-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-dashboard-dark.png) |
+| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/dashboard-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-dashboard-light.png) |
 
 ### Tasks
 
-| | Before | After |
+| | v1 (FYP) | After |
 |---|---|---|
-| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/before-tasks-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-tasks-dark.png) |
-| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/before-tasks-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-tasks-light.png) |
+| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/tasks-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-tasks-dark.png) |
+| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/tasks-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-tasks-light.png) |
 
 ### Task detail
 
-| | Before | After |
+| | v1 (FYP) | After |
 |---|---|---|
-| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/before-tasks-detail-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-tasks-detail-dark.png) |
-| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/before-tasks-detail-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-tasks-detail-light.png) |
+| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/task-detail-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-tasks-detail-dark.png) |
+| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/task-detail-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-tasks-detail-light.png) |
 
 ### Students
 
-| | Before | After |
+| | v1 (FYP) | After |
 |---|---|---|
-| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/before-students-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-students-dark.png) |
-| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/before-students-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-students-light.png) |
+| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/people-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-students-dark.png) |
+| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/people-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-students-light.png) |
 
 ### Student detail
 
-| | Before | After |
+| | v1 (FYP) | After |
 |---|---|---|
-| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/before-students-detail-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-students-detail-dark.png) |
-| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/before-students-detail-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-students-detail-light.png) |
+| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/person-detail-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-students-detail-dark.png) |
+| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/person-detail-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-students-detail-light.png) |
 
 ### My Tasks
 
-| | Before | After |
+| | v1 (FYP) | After |
 |---|---|---|
-| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/before-my-tasks-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-my-tasks-dark.png) |
-| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/before-my-tasks-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-my-tasks-light.png) |
+| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/my-tasks-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-my-tasks-dark.png) |
+| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/my-tasks-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-my-tasks-light.png) |
 
 ### Profile
 
-| | Before | After |
+| | v1 (FYP) | After |
 |---|---|---|
-| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/before-profile-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-profile-dark.png) |
-| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/before-profile-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-profile-light.png) |
+| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/profile-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-profile-dark.png) |
+| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/profile-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-profile-light.png) |
 
 ### Activity log
 
-In the "before" light-mode shot, the description, filters and every table cell
-except the action badges are invisible.
-
-| | Before | After |
+| | v1 (FYP) | After |
 |---|---|---|
-| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/before-logs-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-logs-dark.png) |
-| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/before-logs-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-logs-light.png) |
+| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/logs-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-logs-dark.png) |
+| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/logs-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-logs-light.png) |
 
 ---
 

@@ -115,6 +115,7 @@ In rough order of value:
 - Permissions live in three places that must agree: `permissions.json`, API `ROLE_PERMISSIONS`, SQL `tm_can()`.
 - No emoji in the product UI; outline SVG icons from `ui.tsx`. Varied but tasteful colour, both themes.
 - Each phase gets its own Wiki page with light + dark before/after screenshots (in the wiki's `images/` folder) and a [[Roadmap]] tick.
+- **"Before" is always v1** (the FYP, commit `7fb3bc1`), not an earlier v2 state (owner's rule, 2026-10-27; the portfolio site at 7ymera.github.io reads from this repo). v1 shots live in `images/v1/`, today's in `images/now/`; the full set is [[v1 vs Now|v1-vs-Now]].
 - **Every PR updates `README.md` in the repo and the Wiki's [[Changelog]]** (the owner's rule, 2026-10-26, moved to the Wiki on 2026-10-27), and the author's notes page here in the Wiki.
 - Write-ups, screenshots and notes live in the Wiki, not in `docs/`, so the code stays uncluttered. See [[Home]] for how to edit the Wiki.
 - Never put credentials, client names or work (Axrail) material in this repo.

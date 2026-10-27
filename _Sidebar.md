@@ -2,6 +2,7 @@
 
 **Updates**
 - [[Changelog]]
+- [[v1 vs Now|v1-vs-Now]]
 - [[Roadmap]]
 
 **Phases**

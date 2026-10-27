@@ -1,5 +1,7 @@
 # TaskMatch 2.0: People page and smarter matching (before / after)
 
+> **Before = v1**, the original Final Year Project ([taskmatch-git](https://github.com/7YMERA/taskmatch-git)), run on demo data with the same mock harness. v1 only had a dark theme, so light-mode rows compare against v1's dark screens. The full side-by-side is on [[v1 vs Now|v1-vs-Now]].
+
 This phase does two things. It makes the People page answer the questions a lead actually has
 ("who should take this?", "where are we thin?", "who is overloaded?"), and it replaces the
 matcher's simple ranking with a **fit score** that explains itself. It also makes the free,
@@ -42,10 +44,10 @@ with the missing skill, so a growth pairing comes with a concrete partner.
 
 ## People page
 
-| Before | After |
+| v1 (FYP) | After |
 |---|---|
-| ![People before, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-matching/before-people-light.png) | ![People after, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-matching/after-people-light.png) |
-| ![People before, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-matching/before-people-dark.png) | ![People after, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-matching/after-people-dark.png) |
+| ![People before, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/people-dark.png) | ![People after, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-matching/after-people-light.png) |
+| ![People before, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/people-dark.png) | ![People after, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-matching/after-people-dark.png) |
 
 - **Team at a glance.** Four tiles: who is free right now, team load in hours against capacity,
   skill gaps (and skills that rest on one person), and how much of the declared skill data is
@@ -79,18 +81,18 @@ admins and team leads can assign straight from the list.
 
 ### Person quick view
 
-| Before | After |
+| v1 (FYP) | After |
 |---|---|
-| ![Quick view before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-matching/before-quickview-light.png) | ![Quick view after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-matching/after-quickview-light.png) |
+| ![Quick view before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/person-detail-dark.png) | ![Quick view after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-matching/after-quickview-light.png) |
 
 Adds their active hours against capacity, which skills are proven (and how many times), and the
 open tasks they are the best fit for, with the score.
 
 ## Task recommendations
 
-| Before | After |
+| v1 (FYP) | After |
 |---|---|
-| ![Recommendations before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-matching/before-taskrecs-light.png) | ![Recommendations after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-matching/after-taskrecs-light.png) |
+| ![Recommendations before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/task-detail-dark.png) | ![Recommendations after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-matching/after-taskrecs-light.png) |
 
 Each recommended person now has a score ring and a stacked bar showing where their points come
 from. **Why?** opens the breakdown. Dark mode:

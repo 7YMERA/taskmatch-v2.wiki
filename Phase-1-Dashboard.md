@@ -1,5 +1,7 @@
 # TaskMatch 2.0: Phase 1, dashboards and assignment modes (before / after)
 
+> **Before = v1**, the original Final Year Project ([taskmatch-git](https://github.com/7YMERA/taskmatch-git)), run on demo data with the same mock harness. v1 only had a dark theme, so light-mode rows compare against v1's dark screens. The full side-by-side is on [[v1 vs Now|v1-vs-Now]].
+
 Phase 1 of the feature overhaul. The dashboard used to show totals for one moment in time; it now answers
 "what needs me today, and is it getting better or worse?". Leads can also hand out work automatically
 by best match, round robin or least loaded, with the reason for every pick shown before they confirm.
@@ -51,21 +53,21 @@ legend, and status is always shown as an icon plus a word, never colour alone.
 
 ## Screens
 
-All screenshots use the same seeded demo data, at 1440×900.
+All screenshots use seeded demo data, at 1440×900.
 
 ### Dashboard overview
 
-| | Before | After |
+| | v1 (FYP) | After |
 |---|---|---|
-| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1/before-dashboard-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1/after-dashboard-dark.png) |
-| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1/before-dashboard-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1/after-dashboard-light.png) |
+| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/dashboard-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1/after-dashboard-dark.png) |
+| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/dashboard-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1/after-dashboard-light.png) |
 
 ### Workload
 
-| | Before | After |
+| | v1 (FYP) | After |
 |---|---|---|
-| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1/before-workload-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1/after-workload-dark.png) |
-| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1/before-workload-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1/after-workload-light.png) |
+| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/workload-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1/after-workload-dark.png) |
+| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/workload-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1/after-workload-light.png) |
 
 ### Skills coverage (new)
 
@@ -75,16 +77,15 @@ All screenshots use the same seeded demo data, at 1440×900.
 
 ### Task detail: auto-assign
 
-| | Before | After |
+| | v1 (FYP) | After |
 |---|---|---|
-| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1/before-task-detail-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1/after-task-detail-dark.png) |
-| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1/before-task-detail-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1/after-task-detail-light.png) |
+| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/task-detail-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1/after-task-detail-dark.png) |
+| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/task-detail-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1/after-task-detail-light.png) |
 
 ## How the screenshots were made
 
-Both versions (`main` before this change, and this branch) were built and run locally with
-Playwright. Supabase and the API were replaced by a script that serves the same seeded data to both,
-so the before and after shots show identical numbers.
+Both versions (v1, and this branch) were built and run locally with Playwright. Supabase and the
+API were replaced by a script that serves seeded demo data, so no real data was used.
 
 ## Known limits
 

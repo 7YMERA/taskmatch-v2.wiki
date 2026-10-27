@@ -1,5 +1,7 @@
 # TaskMatch 2.0: Phase 2, roles, permissions and audit trail (before / after)
 
+> **Before = v1**, the original Final Year Project ([taskmatch-git](https://github.com/7YMERA/taskmatch-git)), run on demo data with the same mock harness. v1 only had a dark theme, so light-mode rows compare against v1's dark screens. The full side-by-side is on [[v1 vs Now|v1-vs-Now]].
+
 Phase 2 of the feature overhaul. TaskMatch had two roles, leader and student, and the role was
 stored somewhere any signed-in user could edit about themselves. Now there are four roles, each
 action is checked by the API and by the database, admins manage roles on their own page, and
@@ -98,7 +100,7 @@ the role on every request rather than from the login token.
 
 ## Screens
 
-All screenshots use the same seeded demo data, at 1440×900.
+All screenshots use seeded demo data, at 1440×900.
 
 ### Team & roles (new)
 
@@ -108,10 +110,10 @@ All screenshots use the same seeded demo data, at 1440×900.
 
 ### Audit trail
 
-| | Before (Logs) | After |
+| | v1 (Logs) | After |
 |---|---|---|
-| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase2/before-logs-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase2/after-audit-dark.png) |
-| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase2/before-logs-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase2/after-audit-light.png) |
+| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/logs-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase2/after-audit-dark.png) |
+| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/logs-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase2/after-audit-light.png) |
 
 ### An audit entry opened
 
@@ -121,10 +123,10 @@ All screenshots use the same seeded demo data, at 1440×900.
 
 ### People: role badges and away status
 
-| | Before | After |
+| | v1 (FYP) | After |
 |---|---|---|
-| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase2/before-students-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase2/after-students-dark.png) |
-| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase2/before-students-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase2/after-students-light.png) |
+| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/people-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase2/after-students-dark.png) |
+| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/people-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase2/after-students-light.png) |
 
 ### A viewer's task panel (read only)
 

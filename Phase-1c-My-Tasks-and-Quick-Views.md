@@ -1,5 +1,7 @@
 # TaskMatch 2.0: Phase 1c, My Tasks and quick views (before / after)
 
+> **Before = v1**, the original Final Year Project ([taskmatch-git](https://github.com/7YMERA/taskmatch-git)), run on demo data with the same mock harness. v1 only had a dark theme, so light-mode rows compare against v1's dark screens. The full side-by-side is on [[v1 vs Now|v1-vs-Now]].
+
 Phase 1c of the feature overhaul, done before roles at the owner's request. My Tasks becomes a
 personal focus page, and Tasks and People get side panels, so checking or changing something no
 longer means leaving the list you were working in.
@@ -48,14 +50,14 @@ No database or API changes were needed.
 
 ## Screens
 
-All screenshots use the same seeded demo data, at 1440×900. My Tasks is shown as a member.
+All screenshots use seeded demo data, at 1440×900. My Tasks is shown as a member.
 
 ### My Tasks
 
-| | Before | After |
+| | v1 (FYP) | After |
 |---|---|---|
-| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1c/before-my-tasks-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1c/after-my-tasks-dark.png) |
-| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1c/before-my-tasks-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1c/after-my-tasks-light.png) |
+| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/my-tasks-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1c/after-my-tasks-dark.png) |
+| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/my-tasks-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1c/after-my-tasks-light.png) |
 
 ### Completing a task
 
@@ -65,10 +67,10 @@ All screenshots use the same seeded demo data, at 1440×900. My Tasks is shown a
 
 ### New task
 
-| | Before | After |
+| | v1 (FYP) | After |
 |---|---|---|
-| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1c/before-tasks-new-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1c/after-tasks-new-dark.png) |
-| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1c/before-tasks-new-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1c/after-tasks-new-light.png) |
+| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/new-task-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1c/after-tasks-new-dark.png) |
+| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/new-task-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1c/after-tasks-new-light.png) |
 
 ### Task quick view (new)
 
@@ -78,10 +80,10 @@ All screenshots use the same seeded demo data, at 1440×900. My Tasks is shown a
 
 ### People: cards (new)
 
-| | Before (roster) | After (cards) |
+| | v1 (roster) | After (cards) |
 |---|---|---|
-| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1c/before-students-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1c/after-students-cards-dark.png) |
-| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1c/before-students-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1c/after-students-cards-light.png) |
+| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/people-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1c/after-students-cards-dark.png) |
+| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/people-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1c/after-students-cards-light.png) |
 
 ### Person quick view (new)
 

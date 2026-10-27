@@ -17,6 +17,7 @@ assistants that build it with me (Claude and Kiro).
 | Page | What's in it |
 |---|---|
 | [[Changelog]] | Every release, newest first, with before/after screenshots in light and dark |
+| [[v1 vs Now\|v1-vs-Now]] | Every page of the original FYP next to today's app |
 | [[Roadmap]] | Level 1 (production-grade), Level 2 (smarter matching), Level 3 (product) and what's done |
 | [[Claude Notes\|Claude-Notes]] | What Claude built, challenges, limitations, review findings, next steps |
 | [[Kiro Notes\|Kiro-Notes]] | The same, from Kiro (KiroCrew) |

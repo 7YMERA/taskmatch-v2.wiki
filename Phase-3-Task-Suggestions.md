@@ -1,5 +1,7 @@
 # TaskMatch 2.0: Phase 3, AI assist (before / after)
 
+> **Before = v1**, the original Final Year Project ([taskmatch-git](https://github.com/7YMERA/taskmatch-git)), run on demo data with the same mock harness. v1 only had a dark theme, so light-mode rows compare against v1's dark screens. The full side-by-side is on [[v1 vs Now|v1-vs-Now]].
+
 Setting up a task well is the slowest part of using TaskMatch. You have to pick the right skills
 out of a long list, guess the hours and choose a severity, and the matcher is only as good as those
 choices. Phase 3 adds an AI assistant to the New task panel that suggests all three.
@@ -125,15 +127,15 @@ stand-in server.
 
 ## Screens
 
-All screenshots use the same seeded demo data, at 1440×900. The AI answer in the "after" shots is
+All screenshots use seeded demo data, at 1440×900. The AI answer in the "after" shots is
 a fixed example, not a live call.
 
 ### New task
 
-| | Before | After |
+| | v1 (FYP) | After |
 |---|---|---|
-| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3/before-newtask-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3/after-newtask-dark.png) |
-| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3/before-newtask-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3/after-newtask-light.png) |
+| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/new-task-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3/after-newtask-dark.png) |
+| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/new-task-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3/after-newtask-light.png) |
 
 ### After reviewing: high-confidence suggestions used, one dismissed
 

@@ -2,29 +2,33 @@
 
 > Moved here from `docs/` in the code repo on 2026-10-27. Edit it here in the Wiki from now on.
 
-Every release of TaskMatch 2.0, newest first, compared with what came before it. The very first
-"before" is the original Final Year Project ([`taskmatch-git`](https://github.com/7YMERA/taskmatch-git)).
-Each entry links to its pull request and to a full write-up with more screenshots in light and dark.
+Every release of TaskMatch 2.0, newest first. Every "before" is **v1**, the original Final Year
+Project ([`taskmatch-git`](https://github.com/7YMERA/taskmatch-git)), so each entry shows how far
+the app has come since the FYP. v1 only had a dark theme, so light-mode rows compare against v1's
+dark screens. Each entry links to its pull request and to a full write-up.
+
+**Want the whole picture at once? See [[v1 vs Now|v1-vs-Now]]**: every page of the FYP next to
+today's app, in light and dark.
 
 | Release | What changed | PRs | Write-up |
 |---|---|---|---|
 | [New logo](#new-logo) | Overlap mark, two-tone wordmark, favicon and app icons | #29 | this page |
 | [Bell and Ctrl+K polish](#bell-and-ctrlk-polish) | Notification panel opens on screen, grouped, with icons; palette scrolls, ranks and highlights | #28 | this page |
-| [Review fixes + Level 3 merged](#review-fixes-and-level-3) | Approvals hardened, Jira hosts limited, GitHub/Jira import and matcher auto-tune shipped | #27 | [PHASE-LEVEL3.md](Level-3-Integrations) |
-| [Phase 4: search, settings, exports](#phase-4-search-settings-exports-onboarding) | Ctrl+K palette, Settings page, CSV exports, Getting Started checklist | #24 | [KIRO-NOTES.md](Kiro-Notes) |
-| [Phase 3c: notifications and approvals](#phase-3c-notifications-and-approvals) | Notification bell, approvals inbox for critical tasks | #21, #22 | [PHASE3C-NOTIFICATIONS.md](Phase-3c-Notifications-and-Approvals) |
-| Level 1 finished | Detailed `/health`, blocking lint in CI, no failing Vercel previews | #19, #20 | [ROADMAP.md](Roadmap) |
-| [People page and smarter matching](#people-page-and-smarter-matching) | Fit score out of 100 with its reasons, proven skills, Team insights, Find a match | #18 | [PEOPLE-MATCHING.md](People-Matching) |
+| [Review fixes + Level 3 merged](#review-fixes-and-level-3) | Approvals hardened, Jira hosts limited, GitHub/Jira import and matcher auto-tune shipped | #27 | [Level 3 Integrations](Level-3-Integrations) |
+| [Phase 4: search, settings, exports](#phase-4-search-settings-exports-onboarding) | Ctrl+K palette, Settings page, CSV exports, Getting Started checklist | #24 | [Kiro Notes](Kiro-Notes) |
+| [Phase 3c: notifications and approvals](#phase-3c-notifications-and-approvals) | Notification bell, approvals inbox for critical tasks | #21, #22 | [Phase 3c Notifications and Approvals](Phase-3c-Notifications-and-Approvals) |
+| Level 1 finished | Detailed `/health`, blocking lint in CI, no failing Vercel previews | #19, #20 | [Roadmap](Roadmap) |
+| [People page and smarter matching](#people-page-and-smarter-matching) | Fit score out of 100 with its reasons, proven skills, Team insights, Find a match | #18 | [People Matching](People-Matching) |
 | Demo data | A lived-in demo workspace, a second workspace, two months of history | #13 – #17 | [README](https://github.com/7YMERA/taskmatch-2.0#2-the-database) |
-| [Phase 3b: workspaces and projects](#phase-3b-workspaces-and-projects) | Multi-team like Jira: switcher, invite links, roles per workspace, projects | #12 | [PHASE3B-WORKSPACES.md](Phase-3b-Workspaces-and-Projects) |
-| [Phase 3: suggestions for new tasks](#phase-3-suggestions-for-new-tasks) | Skills, hours and severity suggested with a confidence level; free by default | #10, #11 | [PHASE3-AI-ASSIST.md](Phase-3-Task-Suggestions) |
-| [Phase 2: roles and audit trail](#phase-2-roles-and-audit-trail) | Admin / lead / member / viewer, Members & roles page, audit trail, away status | #9 | [PHASE2-ROLES-AUDIT.md](Phase-2-Roles-and-Audit) |
-| [Phase 1c: My Tasks and quick views](#phase-1c-my-tasks-and-quick-views) | Personal focus page, side-panel quick views, People cards | #8 | [PHASE1C-WORKSPACE.md](Phase-1c-My-Tasks-and-Quick-Views) |
-| [Phase 1b: Tasks and People](#phase-1b-tasks-and-people) | List / board / calendar, saved views, bulk actions, skills matrix | #7 | [PHASE1B-TASKS-PEOPLE.md](Phase-1b-Tasks-and-People) |
-| [Phase 1: dashboard](#phase-1-dashboard) | KPI trends, needs attention, workload heatmap, skills coverage, auto-assign | #5 | [PHASE1-DASHBOARD.md](Phase-1-Dashboard) |
-| [Modern redesign](#modern-redesign) | Neutral theme, one accent colour, light mode that works everywhere | #2, #4 | [REDESIGN.md](Modern-Redesign) |
+| [Phase 3b: workspaces and projects](#phase-3b-workspaces-and-projects) | Multi-team like Jira: switcher, invite links, roles per workspace, projects | #12 | [Phase 3b Workspaces and Projects](Phase-3b-Workspaces-and-Projects) |
+| [Phase 3: suggestions for new tasks](#phase-3-suggestions-for-new-tasks) | Skills, hours and severity suggested with a confidence level; free by default | #10, #11 | [Phase 3 Task Suggestions](Phase-3-Task-Suggestions) |
+| [Phase 2: roles and audit trail](#phase-2-roles-and-audit-trail) | Admin / lead / member / viewer, Members & roles page, audit trail, away status | #9 | [Phase 2 Roles and Audit](Phase-2-Roles-and-Audit) |
+| [Phase 1c: My Tasks and quick views](#phase-1c-my-tasks-and-quick-views) | Personal focus page, side-panel quick views, People cards | #8 | [Phase 1c My Tasks and Quick Views](Phase-1c-My-Tasks-and-Quick-Views) |
+| [Phase 1b: Tasks and People](#phase-1b-tasks-and-people) | List / board / calendar, saved views, bulk actions, skills matrix | #7 | [Phase 1b Tasks and People](Phase-1b-Tasks-and-People) |
+| [Phase 1: dashboard](#phase-1-dashboard) | KPI trends, needs attention, workload heatmap, skills coverage, auto-assign | #5 | [Phase 1 Dashboard](Phase-1-Dashboard) |
+| [Modern redesign](#modern-redesign) | Neutral theme, one accent colour, light mode that works everywhere | #2, #4 | [Modern Redesign](Modern-Redesign) |
 | Security | Login on every endpoint, rate limiting, row-level security on every table | #1, #3 | [README](https://github.com/7YMERA/taskmatch-2.0#old-vs-new-at-a-glance) |
-| [First revamp vs the FYP](#first-revamp-vs-the-fyp) | Login, landing and dashboard against the original project | — | below |
+| [v1 vs today](#v1-vs-today) | The original project's main pages next to today's app | — | [[v1 vs Now|v1-vs-Now]] |
 
 ---
 
@@ -43,13 +47,13 @@ was picked.
 - **Icons.** New favicon (16/32/48 px), a sharp SVG browser icon and a home-screen icon for phones.
 - One shared `Logo` component, so the sidebar, landing page, sign-in pages and footer all changed together.
 
-| Before | After |
+| v1 (FYP) | After |
 |---|---|
-| ![Sidebar before, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/logo/before-sidebar-dark.png) | ![Sidebar after, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/logo/after-sidebar-dark.png) |
-| ![Sidebar before, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/logo/before-sidebar-light.png) | ![Sidebar after, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/logo/after-sidebar-light.png) |
-| ![Landing before, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/logo/before-landing-dark.png) | ![Landing after, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/logo/after-landing-dark.png) |
-| ![Sign in before, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/logo/before-login-light.png) | ![Sign in after, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/logo/after-login-light.png) |
-| ![Sign in before, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/logo/before-login-dark.png) | ![Sign in after, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/logo/after-login-dark.png) |
+| ![Sidebar before, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/dashboard-dark.png) | ![Sidebar after, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/logo/after-sidebar-dark.png) |
+| ![Sidebar before, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/dashboard-dark.png) | ![Sidebar after, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/logo/after-sidebar-light.png) |
+| ![Landing before, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/landing-dark.png) | ![Landing after, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/logo/after-landing-dark.png) |
+| ![Sign in before, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/login-dark.png) | ![Sign in after, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/logo/after-login-light.png) |
+| ![Sign in before, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/login-dark.png) | ![Sign in after, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/logo/after-login-dark.png) |
 
 ---
 
@@ -64,10 +68,12 @@ bell now sits next to the logo. Its panel is placed on screen wherever the bell 
 - unread rows tinted with a dot, plus links to **Open approvals** (leaders) and **Notification settings**
 - Esc to close; opening one marks it read straight away
 
-| Before | After |
+| v1 (FYP) | After |
 |---|---|
-| ![Bell before, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/bell-palette/before-bell-dark.png) | ![Bell after, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/bell-palette/after-bell-dark.png) |
-| ![Bell before, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/bell-palette/before-bell-light.png) | ![Bell after, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/bell-palette/after-bell-light.png) |
+| ![Bell before, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/dashboard-dark.png) | ![Bell after, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/bell-palette/after-bell-dark.png) |
+| ![Bell before, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/dashboard-dark.png) | ![Bell after, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/bell-palette/after-bell-light.png) |
+
+v1 had no notifications at all, so the left column shows v1's dashboard for reference.
 
 **Ctrl+K palette.** Moving with the arrow keys used to leave the highlighted row out of sight, the
 search box showed a heavy focus outline, Windows users were shown ⌘ instead of Ctrl, and every task
@@ -81,10 +87,10 @@ had the same grey tick. Now:
 - data reloads each time the palette opens, so new tasks show up without refreshing the page
 - a search button in the mobile top bar opens it on phones
 
-| Before | After |
+| v1 (FYP) | After |
 |---|---|
-| ![Palette search before, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/bell-palette/before-palette-search-light.png) | ![Palette search after, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/bell-palette/after-palette-search-light.png) |
-| ![Palette before, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/bell-palette/before-palette-dark.png) | ![Palette after, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/bell-palette/after-palette-dark.png) |
+| ![Palette search before, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/dashboard-dark.png) | ![Palette search after, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/bell-palette/after-palette-search-light.png) |
+| ![Palette before, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/dashboard-dark.png) | ![Palette after, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/bell-palette/after-palette-dark.png) |
 
 ---
 
@@ -94,7 +100,7 @@ No visual change. The Level 3 work (GitHub Issues and Jira import, matcher calib
 auto-tune, on the **Integrations** page) was merged into `main`. Approvals were made safer: members
 only see their own requests, a critical-task request can't carry a hand-made payload, and a request
 can only be decided once. Jira import only talks to `*.atlassian.net`. See
-[CLAUDE-NOTES.md](Claude-Notes#review-of-kiros-work-since-18-written-2026-10-26).
+[Claude Notes](Claude-Notes#review-of-kiros-work-since-18-written-2026-10-26).
 
 ---
 
@@ -123,36 +129,36 @@ admin to approve or reject it, and the member is told either way.
 
 ## People page and smarter matching
 
-| Before | After |
+| v1 (FYP) | After |
 |---|---|
-| ![People before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-matching/before-people-light.png) | ![People after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-matching/after-people-light.png) |
-| ![Quick view before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-matching/before-quickview-dark.png) | ![Team insights](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-matching/after-insights-dark.png) |
+| ![People before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/people-dark.png) | ![People after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-matching/after-people-light.png) |
+| ![Quick view before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/person-detail-dark.png) | ![Team insights](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-matching/after-insights-dark.png) |
 
 ---
 
 ## Phase 3b: workspaces and projects
 
-| Before | After |
+| v1 (FYP) | After |
 |---|---|
-| ![Switcher before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3b/before-switcher-dark.png) | ![Switcher after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3b/after-switcher-dark.png) |
-| ![Members before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3b/before-members-light.png) | ![Members after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3b/after-members-light.png) |
+| ![Switcher before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/dashboard-dark.png) | ![Switcher after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3b/after-switcher-dark.png) |
+| ![Members before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/people-dark.png) | ![Members after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3b/after-members-light.png) |
 
 ---
 
 ## Phase 3: suggestions for new tasks
 
-| Before | After |
+| v1 (FYP) | After |
 |---|---|
-| ![New task before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3/before-newtask-light.png) | ![New task after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3/after-newtask-light.png) |
+| ![New task before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/new-task-dark.png) | ![New task after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3/after-newtask-light.png) |
 
 ---
 
 ## Phase 2: roles and audit trail
 
-| Before | After |
+| v1 (FYP) | After |
 |---|---|
-| ![Activity log before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase2/before-logs-dark.png) | ![Audit trail after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase2/after-audit-dark.png) |
-| ![Students before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase2/before-students-light.png) | ![Members & roles](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase2/after-team-light.png) |
+| ![Activity log before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/logs-dark.png) | ![Audit trail after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase2/after-audit-dark.png) |
+| ![Students before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/people-dark.png) | ![Members & roles](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase2/after-team-light.png) |
 
 ---
 
@@ -166,40 +172,42 @@ admin to approve or reject it, and the member is told either way.
 
 ## Phase 1b: Tasks and People
 
-| Before | After |
+| v1 (FYP) | After |
 |---|---|
-| ![Tasks before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1b/before-tasks-light.png) | ![Tasks after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1b/after-tasks-light.png) |
-| ![Students before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1b/before-students-dark.png) | ![Skills matrix](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1b/after-students-matrix-dark.png) |
+| ![Tasks before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/tasks-dark.png) | ![Tasks after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1b/after-tasks-light.png) |
+| ![Students before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/people-dark.png) | ![Skills matrix](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1b/after-students-matrix-dark.png) |
 
 ---
 
 ## Phase 1: dashboard
 
-| Before | After |
+| v1 (FYP) | After |
 |---|---|
-| ![Dashboard before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1/before-dashboard-dark.png) | ![Dashboard after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1/after-dashboard-dark.png) |
-| ![Workload before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1/before-workload-light.png) | ![Workload after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1/after-workload-light.png) |
+| ![Dashboard before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/dashboard-dark.png) | ![Dashboard after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1/after-dashboard-dark.png) |
+| ![Workload before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/workload-dark.png) | ![Workload after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1/after-workload-light.png) |
 
 ---
 
 ## Modern redesign
 
-| Before | After |
+| v1 (FYP) | After |
 |---|---|
-| ![Dashboard before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/before-dashboard-light.png) | ![Dashboard after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-dashboard-light.png) |
-| ![Sign up before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/before-signup-light.png) | ![Sign up after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-signup-light.png) |
+| ![Dashboard before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/dashboard-dark.png) | ![Dashboard after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-dashboard-light.png) |
+| ![Sign up before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/signup-dark.png) | ![Sign up after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-signup-light.png) |
 
 ---
 
-## First revamp vs the FYP
+## v1 vs today
 
-The original project's pages next to the first 2.0 revamp, before the modern redesign.
+The original project's main pages next to today's app. More pages, in both themes, on
+[[v1 vs Now|v1-vs-Now]].
 
-| Page | Before (FYP) | After |
+| Page | v1 (FYP) | Today |
 |---|---|---|
-| Login | ![Login before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/before-login.png) | ![Login after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/after-login.png) |
-| Landing | ![Landing before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/before-landing.png) | ![Landing after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/after-landing.png) |
-| Dashboard | ![Dashboard before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/before-dashboard.png) | ![Dashboard after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/after-dashboard.png) |
+| Landing | ![Landing, v1](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/landing-dark.png) | ![Landing, today](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/now/landing-light.png) |
+| Sign in | ![Sign in, v1](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/login-dark.png) | ![Sign in, today](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/now/login-dark.png) |
+| Dashboard | ![Dashboard, v1](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/dashboard-dark.png) | ![Dashboard, today](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/now/dashboard-dark.png) |
+| Tasks | ![Tasks, v1](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/v1/tasks-dark.png) | ![Tasks, today](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/now/tasks-light.png) |
 
-> Screenshots from the redesign onwards are taken at 1440×900 against the same seeded data for
-> "before" and "after", in both themes.
+> All screenshots are 1440×900, taken with Playwright against mocked Supabase and API data, so no
+> real data is shown.
