@@ -104,33 +104,33 @@ All screenshots use the same seeded demo data, at 1440×900.
 
 | Dark | Light |
 |---|---|
-| ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase2/after-team-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase2/after-team-light.png) |
+| ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase2/after-team-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase2/after-team-light.png) |
 
 ### Audit trail
 
 | | Before (Logs) | After |
 |---|---|---|
-| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase2/before-logs-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase2/after-audit-dark.png) |
-| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase2/before-logs-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase2/after-audit-light.png) |
+| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase2/before-logs-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase2/after-audit-dark.png) |
+| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase2/before-logs-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase2/after-audit-light.png) |
 
 ### An audit entry opened
 
 | Dark | Light |
 |---|---|
-| ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase2/after-audit-detail-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase2/after-audit-detail-light.png) |
+| ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase2/after-audit-detail-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase2/after-audit-detail-light.png) |
 
 ### People: role badges and away status
 
 | | Before | After |
 |---|---|---|
-| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase2/before-students-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase2/after-students-dark.png) |
-| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase2/before-students-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase2/after-students-light.png) |
+| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase2/before-students-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase2/after-students-dark.png) |
+| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase2/before-students-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase2/after-students-light.png) |
 
 ### A viewer's task panel (read only)
 
 | Dark | Light |
 |---|---|
-| ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase2/after-tasks-viewer-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase2/after-tasks-viewer-light.png) |
+| ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase2/after-tasks-viewer-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase2/after-tasks-viewer-light.png) |
 
 ## Known limits
 

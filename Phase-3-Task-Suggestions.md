@@ -79,7 +79,7 @@ It gets better as the team finishes more tasks.
 
 | Dark | Light |
 |---|---|
-| ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase3/after-newtask-builtin-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase3/after-newtask-builtin-light.png) |
+| ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3/after-newtask-builtin-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3/after-newtask-builtin-light.png) |
 
 ## Setting up AI (optional)
 
@@ -132,14 +132,14 @@ a fixed example, not a live call.
 
 | | Before | After |
 |---|---|---|
-| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase3/before-newtask-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase3/after-newtask-dark.png) |
-| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase3/before-newtask-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase3/after-newtask-light.png) |
+| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3/before-newtask-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3/after-newtask-dark.png) |
+| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3/before-newtask-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3/after-newtask-light.png) |
 
 ### After reviewing: high-confidence suggestions used, one dismissed
 
 | Dark | Light |
 |---|---|
-| ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase3/after-newtask-reviewed-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase3/after-newtask-reviewed-light.png) |
+| ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3/after-newtask-reviewed-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3/after-newtask-reviewed-light.png) |
 
 ## Next
 

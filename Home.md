@@ -6,7 +6,7 @@ track record. It is a rebuild of my UTP Final Year Project
 
 **Live app:** https://taskmatch-umber.vercel.app · **Code:** [7YMERA/taskmatch-2.0](https://github.com/7YMERA/taskmatch-2.0)
 
-![TaskMatch 2.0 dashboard](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1/after-dashboard-dark.png)
+![TaskMatch 2.0 dashboard](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1/after-dashboard-dark.png)
 
 This Wiki holds the project's updates, so the code repository stays clean: what changed in each
 release with before/after screenshots, a write-up per phase, the roadmap, and notes from the two AI
@@ -42,8 +42,8 @@ Every pull request updates the repo's `README.md` **and** this Wiki: a new entry
 [[Changelog]] (light + dark screenshots where the UI changed) and a row in the author's notes page.
 
 - **In the browser:** open a page, click **Edit**, change it, click **Save page**.
-- **With git:** `git clone https://github.com/7YMERA/taskmatch-2.0.wiki.git`, edit the `.md` files,
+- **With git:** `git clone https://github.com/7YMERA/taskmatch-v2.wiki.git`, edit the `.md` files,
   commit and push. Screenshots go in `images/<release>/` and are shown with
-  `![alt](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/<release>/<file>.png)`.
+  `![alt](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/<release>/<file>.png)`.
 - Wiki edits go live immediately (there is no pull request), so double-check before saving.
 - The repo is public: **never put passwords, keys or tokens on any page.**

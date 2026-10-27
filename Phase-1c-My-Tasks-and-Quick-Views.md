@@ -54,40 +54,40 @@ All screenshots use the same seeded demo data, at 1440×900. My Tasks is shown a
 
 | | Before | After |
 |---|---|---|
-| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1c/before-my-tasks-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1c/after-my-tasks-dark.png) |
-| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1c/before-my-tasks-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1c/after-my-tasks-light.png) |
+| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1c/before-my-tasks-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1c/after-my-tasks-dark.png) |
+| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1c/before-my-tasks-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1c/after-my-tasks-light.png) |
 
 ### Completing a task
 
 | Dark | Light |
 |---|---|
-| ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1c/after-my-tasks-complete-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1c/after-my-tasks-complete-light.png) |
+| ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1c/after-my-tasks-complete-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1c/after-my-tasks-complete-light.png) |
 
 ### New task
 
 | | Before | After |
 |---|---|---|
-| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1c/before-tasks-new-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1c/after-tasks-new-dark.png) |
-| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1c/before-tasks-new-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1c/after-tasks-new-light.png) |
+| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1c/before-tasks-new-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1c/after-tasks-new-dark.png) |
+| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1c/before-tasks-new-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1c/after-tasks-new-light.png) |
 
 ### Task quick view (new)
 
 | Dark | Light |
 |---|---|
-| ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1c/after-tasks-quick-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1c/after-tasks-quick-light.png) |
+| ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1c/after-tasks-quick-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1c/after-tasks-quick-light.png) |
 
 ### People: cards (new)
 
 | | Before (roster) | After (cards) |
 |---|---|---|
-| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1c/before-students-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1c/after-students-cards-dark.png) |
-| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1c/before-students-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1c/after-students-cards-light.png) |
+| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1c/before-students-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1c/after-students-cards-dark.png) |
+| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1c/before-students-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1c/after-students-cards-light.png) |
 
 ### Person quick view (new)
 
 | Dark | Light |
 |---|---|
-| ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1c/after-students-quick-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1c/after-students-quick-light.png) |
+| ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1c/after-students-quick-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1c/after-students-quick-light.png) |
 
 ## Known limits
 

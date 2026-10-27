@@ -49,20 +49,20 @@ All screenshots use the same seeded demo data, at 1440×900.
 
 | | Before | After |
 |---|---|---|
-| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1b/before-tasks-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1b/after-tasks-dark.png) |
-| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1b/before-tasks-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1b/after-tasks-light.png) |
+| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1b/before-tasks-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1b/after-tasks-dark.png) |
+| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1b/before-tasks-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1b/after-tasks-light.png) |
 
 ### Tasks: board (new)
 
 | Dark | Light |
 |---|---|
-| ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1b/after-tasks-board-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1b/after-tasks-board-light.png) |
+| ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1b/after-tasks-board-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1b/after-tasks-board-light.png) |
 
 ### Tasks: calendar (new)
 
 | Dark | Light |
 |---|---|
-| ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1b/after-tasks-calendar-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1b/after-tasks-calendar-light.png) |
+| ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1b/after-tasks-calendar-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1b/after-tasks-calendar-light.png) |
 
 ### People: filtered roster
 
@@ -71,14 +71,14 @@ room, sorted by most available.
 
 | | Before | After |
 |---|---|---|
-| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1b/before-students-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1b/after-students-dark.png) |
-| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1b/before-students-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1b/after-students-light.png) |
+| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1b/before-students-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1b/after-students-dark.png) |
+| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1b/before-students-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1b/after-students-light.png) |
 
 ### People: skills matrix (new)
 
 | Dark | Light |
 |---|---|
-| ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1b/after-students-matrix-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1b/after-students-matrix-light.png) |
+| ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1b/after-students-matrix-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1b/after-students-matrix-light.png) |
 
 ## How the screenshots were made
 

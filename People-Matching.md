@@ -44,8 +44,8 @@ with the missing skill, so a growth pairing comes with a concrete partner.
 
 | Before | After |
 |---|---|
-| ![People before, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/people-matching/before-people-light.png) | ![People after, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/people-matching/after-people-light.png) |
-| ![People before, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/people-matching/before-people-dark.png) | ![People after, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/people-matching/after-people-dark.png) |
+| ![People before, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-matching/before-people-light.png) | ![People after, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-matching/after-people-light.png) |
+| ![People before, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-matching/before-people-dark.png) | ![People after, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-matching/after-people-dark.png) |
 
 - **Team at a glance.** Four tiles: who is free right now, team load in hours against capacity,
   skill gaps (and skills that rest on one person), and how much of the declared skill data is
@@ -57,7 +57,7 @@ with the missing skill, so a growth pairing comes with a concrete partner.
 
 | Light | Dark |
 |---|---|
-| ![Team insights, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/people-matching/after-insights-light.png) | ![Team insights, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/people-matching/after-insights-dark.png) |
+| ![Team insights, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-matching/after-insights-light.png) | ![Team insights, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-matching/after-insights-dark.png) |
 
 - **Needs attention:** open tasks that nobody available can take, and skills where only one person
   has the level open work needs, with who to pair them with.
@@ -71,7 +71,7 @@ with the missing skill, so a growth pairing comes with a concrete partner.
 
 | Light | Dark |
 |---|---|
-| ![Find a match, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/people-matching/after-find-light.png) | ![Find a match, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/people-matching/after-find-dark.png) |
+| ![Find a match, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-matching/after-find-light.png) | ![Find a match, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-matching/after-find-dark.png) |
 
 Pick the skills and levels the work needs, or start from an open task, optionally describe it, and
 press **Find people**. Everyone is ranked by fit score with the reasons. Starting from an open task,
@@ -81,7 +81,7 @@ admins and team leads can assign straight from the list.
 
 | Before | After |
 |---|---|
-| ![Quick view before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/people-matching/before-quickview-light.png) | ![Quick view after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/people-matching/after-quickview-light.png) |
+| ![Quick view before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-matching/before-quickview-light.png) | ![Quick view after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-matching/after-quickview-light.png) |
 
 Adds their active hours against capacity, which skills are proven (and how many times), and the
 open tasks they are the best fit for, with the score.
@@ -90,17 +90,17 @@ open tasks they are the best fit for, with the score.
 
 | Before | After |
 |---|---|
-| ![Recommendations before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/people-matching/before-taskrecs-light.png) | ![Recommendations after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/people-matching/after-taskrecs-light.png) |
+| ![Recommendations before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-matching/before-taskrecs-light.png) | ![Recommendations after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-matching/after-taskrecs-light.png) |
 
 Each recommended person now has a score ring and a stacked bar showing where their points come
 from. **Why?** opens the breakdown. Dark mode:
-![Recommendations after, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/people-matching/after-taskrecs-dark.png)
+![Recommendations after, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-matching/after-taskrecs-dark.png)
 
 ## New task: who could take this, and smarter suggestions
 
 | Who could take this? (dark) | Suggestions with the estimate note (light) |
 |---|---|
-| ![New task, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/people-matching/after-newtask-dark.png) | ![New task, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/people-matching/after-newtask-light.png) |
+| ![New task, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-matching/after-newtask-dark.png) | ![New task, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-matching/after-newtask-light.png) |
 
 - **Who could take this?** As soon as skills are picked, the top three people by fit score, and how
   many meet every skill. If nobody does, it says so before the task is created, with the closest

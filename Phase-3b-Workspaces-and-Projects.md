@@ -137,42 +137,42 @@ All screenshots use the same seeded demo data at 1440×900.
 
 | | Before | After |
 |---|---|---|
-| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase3b/before-members-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase3b/after-members-dark.png) |
-| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase3b/before-members-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase3b/after-members-light.png) |
+| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3b/before-members-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3b/after-members-dark.png) |
+| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3b/before-members-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3b/after-members-light.png) |
 
 ### Sidebar: workspace switcher
 
 | | Before | After |
 |---|---|---|
-| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase3b/before-switcher-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase3b/after-switcher-dark.png) |
-| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase3b/before-switcher-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase3b/after-switcher-light.png) |
+| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3b/before-switcher-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3b/after-switcher-dark.png) |
+| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3b/before-switcher-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3b/after-switcher-light.png) |
 
 ### Tasks: project tags and filter
 
 | | Before | After |
 |---|---|---|
-| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase3b/before-tasks-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase3b/after-tasks-dark.png) |
-| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase3b/before-tasks-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase3b/after-tasks-light.png) |
+| Dark | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3b/before-tasks-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3b/after-tasks-dark.png) |
+| Light | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3b/before-tasks-light.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3b/after-tasks-light.png) |
 
 Filtered to one project:
 
 | Dark | Light |
 |---|---|
-| ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase3b/after-tasks-project-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase3b/after-tasks-project-light.png) |
+| ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3b/after-tasks-project-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3b/after-tasks-project-light.png) |
 
 ### Projects (new)
 
 | Dark | Light |
 |---|---|
-| ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase3b/after-projects-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase3b/after-projects-light.png) |
-| ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase3b/after-projects-new-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase3b/after-projects-new-light.png) |
+| ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3b/after-projects-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3b/after-projects-light.png) |
+| ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3b/after-projects-new-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3b/after-projects-new-light.png) |
 
 ### Setting up a workspace, and an invite link (new)
 
 | Dark | Light |
 |---|---|
-| ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase3b/after-onboarding-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase3b/after-onboarding-light.png) |
-| ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase3b/after-join-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase3b/after-join-light.png) |
+| ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3b/after-onboarding-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3b/after-onboarding-light.png) |
+| ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3b/after-join-dark.png) | ![](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3b/after-join-light.png) |
 
 ## Next
 

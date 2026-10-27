@@ -40,8 +40,8 @@ bell now sits next to the logo. Its panel is placed on screen wherever the bell 
 
 | Before | After |
 |---|---|
-| ![Bell before, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/bell-palette/before-bell-dark.png) | ![Bell after, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/bell-palette/after-bell-dark.png) |
-| ![Bell before, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/bell-palette/before-bell-light.png) | ![Bell after, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/bell-palette/after-bell-light.png) |
+| ![Bell before, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/bell-palette/before-bell-dark.png) | ![Bell after, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/bell-palette/after-bell-dark.png) |
+| ![Bell before, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/bell-palette/before-bell-light.png) | ![Bell after, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/bell-palette/after-bell-light.png) |
 
 **Ctrl+K palette.** Moving with the arrow keys used to leave the highlighted row out of sight, the
 search box showed a heavy focus outline, Windows users were shown ⌘ instead of Ctrl, and every task
@@ -57,8 +57,8 @@ had the same grey tick. Now:
 
 | Before | After |
 |---|---|
-| ![Palette search before, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/bell-palette/before-palette-search-light.png) | ![Palette search after, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/bell-palette/after-palette-search-light.png) |
-| ![Palette before, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/bell-palette/before-palette-dark.png) | ![Palette after, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/bell-palette/after-palette-dark.png) |
+| ![Palette search before, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/bell-palette/before-palette-search-light.png) | ![Palette search after, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/bell-palette/after-palette-search-light.png) |
+| ![Palette before, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/bell-palette/before-palette-dark.png) | ![Palette after, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/bell-palette/after-palette-dark.png) |
 
 ---
 
@@ -80,7 +80,7 @@ Started checklist live in the palette and on the dashboard.
 
 | Dark | Light |
 |---|---|
-| ![Settings, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/bell-palette/new-settings-dark.png) | ![Settings, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/bell-palette/new-settings-light.png) |
+| ![Settings, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/bell-palette/new-settings-dark.png) | ![Settings, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/bell-palette/new-settings-light.png) |
 
 ---
 
@@ -91,7 +91,7 @@ admin to approve or reject it, and the member is told either way.
 
 | Dark | Light |
 |---|---|
-| ![Approvals, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/bell-palette/new-approvals-dark.png) | ![Approvals, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/bell-palette/new-approvals-light.png) |
+| ![Approvals, dark](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/bell-palette/new-approvals-dark.png) | ![Approvals, light](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/bell-palette/new-approvals-light.png) |
 
 ---
 
@@ -99,8 +99,8 @@ admin to approve or reject it, and the member is told either way.
 
 | Before | After |
 |---|---|
-| ![People before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/people-matching/before-people-light.png) | ![People after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/people-matching/after-people-light.png) |
-| ![Quick view before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/people-matching/before-quickview-dark.png) | ![Team insights](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/people-matching/after-insights-dark.png) |
+| ![People before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-matching/before-people-light.png) | ![People after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-matching/after-people-light.png) |
+| ![Quick view before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-matching/before-quickview-dark.png) | ![Team insights](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/people-matching/after-insights-dark.png) |
 
 ---
 
@@ -108,8 +108,8 @@ admin to approve or reject it, and the member is told either way.
 
 | Before | After |
 |---|---|
-| ![Switcher before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase3b/before-switcher-dark.png) | ![Switcher after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase3b/after-switcher-dark.png) |
-| ![Members before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase3b/before-members-light.png) | ![Members after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase3b/after-members-light.png) |
+| ![Switcher before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3b/before-switcher-dark.png) | ![Switcher after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3b/after-switcher-dark.png) |
+| ![Members before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3b/before-members-light.png) | ![Members after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3b/after-members-light.png) |
 
 ---
 
@@ -117,7 +117,7 @@ admin to approve or reject it, and the member is told either way.
 
 | Before | After |
 |---|---|
-| ![New task before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase3/before-newtask-light.png) | ![New task after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase3/after-newtask-light.png) |
+| ![New task before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3/before-newtask-light.png) | ![New task after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase3/after-newtask-light.png) |
 
 ---
 
@@ -125,8 +125,8 @@ admin to approve or reject it, and the member is told either way.
 
 | Before | After |
 |---|---|
-| ![Activity log before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase2/before-logs-dark.png) | ![Audit trail after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase2/after-audit-dark.png) |
-| ![Students before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase2/before-students-light.png) | ![Members & roles](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase2/after-team-light.png) |
+| ![Activity log before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase2/before-logs-dark.png) | ![Audit trail after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase2/after-audit-dark.png) |
+| ![Students before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase2/before-students-light.png) | ![Members & roles](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase2/after-team-light.png) |
 
 ---
 
@@ -134,7 +134,7 @@ admin to approve or reject it, and the member is told either way.
 
 | My Tasks | Complete dialog |
 |---|---|
-| ![My Tasks](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1c/after-my-tasks-light.png) | ![Complete dialog](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1c/after-my-tasks-complete-dark.png) |
+| ![My Tasks](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1c/after-my-tasks-light.png) | ![Complete dialog](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1c/after-my-tasks-complete-dark.png) |
 
 ---
 
@@ -142,8 +142,8 @@ admin to approve or reject it, and the member is told either way.
 
 | Before | After |
 |---|---|
-| ![Tasks before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1b/before-tasks-light.png) | ![Tasks after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1b/after-tasks-light.png) |
-| ![Students before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1b/before-students-dark.png) | ![Skills matrix](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1b/after-students-matrix-dark.png) |
+| ![Tasks before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1b/before-tasks-light.png) | ![Tasks after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1b/after-tasks-light.png) |
+| ![Students before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1b/before-students-dark.png) | ![Skills matrix](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1b/after-students-matrix-dark.png) |
 
 ---
 
@@ -151,8 +151,8 @@ admin to approve or reject it, and the member is told either way.
 
 | Before | After |
 |---|---|
-| ![Dashboard before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1/before-dashboard-dark.png) | ![Dashboard after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1/after-dashboard-dark.png) |
-| ![Workload before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1/before-workload-light.png) | ![Workload after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/phase1/after-workload-light.png) |
+| ![Dashboard before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1/before-dashboard-dark.png) | ![Dashboard after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1/after-dashboard-dark.png) |
+| ![Workload before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1/before-workload-light.png) | ![Workload after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/phase1/after-workload-light.png) |
 
 ---
 
@@ -160,8 +160,8 @@ admin to approve or reject it, and the member is told either way.
 
 | Before | After |
 |---|---|
-| ![Dashboard before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/redesign/before-dashboard-light.png) | ![Dashboard after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/redesign/after-dashboard-light.png) |
-| ![Sign up before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/redesign/before-signup-light.png) | ![Sign up after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/redesign/after-signup-light.png) |
+| ![Dashboard before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/before-dashboard-light.png) | ![Dashboard after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-dashboard-light.png) |
+| ![Sign up before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/before-signup-light.png) | ![Sign up after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/redesign/after-signup-light.png) |
 
 ---
 
@@ -171,9 +171,9 @@ The original project's pages next to the first 2.0 revamp, before the modern red
 
 | Page | Before (FYP) | After |
 |---|---|---|
-| Login | ![Login before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/before-login.png) | ![Login after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/after-login.png) |
-| Landing | ![Landing before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/before-landing.png) | ![Landing after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/after-landing.png) |
-| Dashboard | ![Dashboard before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/before-dashboard.png) | ![Dashboard after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-2.0/images/after-dashboard.png) |
+| Login | ![Login before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/before-login.png) | ![Login after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/after-login.png) |
+| Landing | ![Landing before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/before-landing.png) | ![Landing after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/after-landing.png) |
+| Dashboard | ![Dashboard before](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/before-dashboard.png) | ![Dashboard after](https://raw.githubusercontent.com/wiki/7YMERA/taskmatch-v2/images/after-dashboard.png) |
 
 > Screenshots from the redesign onwards are taken at 1440×900 against the same seeded data for
 > "before" and "after", in both themes.
