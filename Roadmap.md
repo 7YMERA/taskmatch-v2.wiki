@@ -107,3 +107,69 @@ Biggest scope. "Startup", not "FYP".
   **blocking** CI gate for real errors (type errors, syntax, impure render calls)
   while the `any`/compiler cleanup is tracked here. Type-check and tests are also
   blocking gates.
+
+---
+
+## Level 4 — Beyond the FYP: where TaskMatch could go (Kiro's suggestions, 2026-10-27)
+
+Levels 1–3 took a student project to production-grade. This level is the **product vision** — ideas worth considering if TaskMatch keeps growing past a portfolio piece. Nothing here is started; it's a menu, roughly grouped by theme and ordered by value-for-effort within each group. Pick based on who actually uses it.
+
+### Theme A — Close the integration loop (highest near-term value)
+The import exists but is one-directional and one-shot. Making it *live* is the biggest jump in perceived quality.
+
+| Idea | What it does | Effort |
+|---|---|---|
+| **Import status re-sync** | When a GitHub/Jira issue closes, the matching TaskMatch task updates automatically (uses the `external_ref` already stored). A scheduled job or a webhook. | medium |
+| **Two-way sync** | Completing a task in TaskMatch comments/closes the source issue. Turns TaskMatch from a copy into a real front-end for the team's backlog. | medium-large |
+| **More sources** | Linear, Trello, Asana, GitLab — same preview→pick→import→dedupe frame, cheap once the pattern exists. | small each |
+| **Slack / Teams bot** | "assign TASK-12 to me", approval prompts, daily digest — meet the team where they already talk. | large |
+
+### Theme B — Make the matcher a selling point
+The explainable, self-tuning matcher is TaskMatch's actual differentiator. Lean into it.
+
+| Idea | What it does | Effort |
+|---|---|---|
+| **Matcher explainability in the UI** | Show the per-factor breakdown ("skills 42, record 28…") on every recommendation, so leaders trust and can challenge it. | small |
+| **Per-person capacity model** | Replace the flat WIP/hours cap with real per-person availability (part-time, leave, focus time). The dissertation flagged workload as the weakest signal. | medium |
+| **"What-if" assignment** | Preview how a new assignment shifts everyone's workload before confirming. | medium |
+| **Skill-gap hiring/training view** | "Your team is one step short on X" — turn the skills-coverage data into an actionable recommendation. | medium |
+| **Learning-curve suggestions** | Deliberately assign a stretch task to grow a skill (with a mentor pairing) — aligns with the FYP's development angle. | large |
+
+### Theme C — Reporting & insight (PM-facing)
+The data already exists in audit + assignments; this is surfacing it.
+
+| Idea | What it does | Effort |
+|---|---|---|
+| **Insights/reporting page** | Completion rate, on-time %, workload per person, matcher-calibration trend over time, cycle time. | medium |
+| **Exportable reports / scheduled digests** | Weekly email/PDF summary for a lead or stakeholder. | medium |
+| **Burndown & velocity per project** | Standard delivery charts, scoped per project key. | medium |
+
+### Theme D — Collaboration & scale
+Features that matter once more than one small team uses it.
+
+| Idea | What it does | Effort |
+|---|---|---|
+| **Email notifications** | The bell is in-app only; real email on assign/approval/decision. Needs an email provider (Resend). | small-medium |
+| **Comments & activity on a task** | Discussion thread + @mentions per task, feeding the notification centre. | medium |
+| **Recurring & templated tasks** | For repeatable work; templates with pre-filled skills/severity. | small |
+| **Dependencies & subtasks** | "blocked by", parent/child — real project structure. | medium |
+| **Mobile-responsive polish / PWA** | Usable on a phone; installable. | medium |
+| **Public API + tokens** | Let teams build their own automations on top. | large |
+
+### Theme E — Trust, polish, and portfolio shine
+Cheap wins that make it *look* like a real product (it's a portfolio piece too).
+
+| Idea | What it does | Effort |
+|---|---|---|
+| **Onboarding tour** | First-run walkthrough beyond the Getting Started checklist. | small |
+| **Accessibility pass** | Keyboard nav audit, ARIA, contrast — already partly there (palette is keyboard-first). | small-medium |
+| **Audit-log export & retention** | Compliance-friendly audit history. | small |
+| **Billing/plan scaffolding** | If it ever becomes multi-tenant SaaS, a plan/seat model (Stripe — the pattern exists from mylokalevent). | large |
+| **Demo/sandbox mode** | A one-click reset-to-demo workspace for showing it off. | small |
+
+### Kiro's recommended path (if I had to pick 3)
+1. **Import status re-sync** (Theme A) — turns the headline integration feature from a gimmick into something alive. Builds on what's already stored.
+2. **Matcher explainability in the UI** (Theme B) — small effort, directly showcases the product's unique angle, and makes the auto-tune feature legible to a leader.
+3. **Insights/reporting page** (Theme C) — the data is already there; it gives the PM-facing story a strong finish and reads very well in a portfolio.
+
+Everything above is a suggestion, not a commitment — the point is to have the map written down so either assistant (or the owner) can pick the next move deliberately.
