@@ -12,6 +12,7 @@ today's app, in light and dark.
 
 | Release | What changed | PRs | Write-up |
 |---|---|---|---|
+| [No more failed preview emails](#no-more-failed-preview-emails) | Explains the failed Vercel previews and adds shared repo rules for Claude and Kiro (no UI change) | #34 | this page |
 | [People page and Find a match](#people-page-and-find-a-match) | Students becomes People at `/people`; Find a match gets its own page and a sidebar entry | #33 | this page |
 | [API on Vercel](#api-on-vercel) | The API moves from Render into the site's Vercel project, under `/api`: no 50-second wake-up | #31 | this page |
 | [New logo](#new-logo) | Overlap mark, two-tone wordmark, favicon and app icons | #29 | this page |
@@ -33,6 +34,14 @@ today's app, in light and dark.
 | [v1 vs today](#v1-vs-today) | The original project's main pages next to today's app | — | [[v1 vs Now|v1-vs-Now]] |
 
 ---
+
+## No more failed preview emails
+
+**PR [#34](https://github.com/7YMERA/taskmatch-v2/pull/34)** · repo housekeeping, no UI change, so no screenshots.
+
+**Before:** the owner got a "failed deployment" email for almost every push. GitHub Actions were all green; the failures were Vercel preview builds of `wiki-staging` (Wiki pages only, so no `vercel.json`) and Kiro's old `level-3b-jira-autotune` branch (an older `vercel.json` that missed branch names with a slash). Vercel reads `vercel.json` from the branch being pushed, and on the Hobby plan builds of commits not tied to the owner's account fail.
+
+**After:** a shared `AGENTS.md` (loaded by `CLAUDE.md` for Claude and `.kiro/steering/repo-rules.md` for Kiro) says: branch from `main`, never push to old branches, never stage Wiki pages on a code branch, commit as the owner's GitHub no-reply address, never commit secrets.
 
 ## People page and Find a match
 
