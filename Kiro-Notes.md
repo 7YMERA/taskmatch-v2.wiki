@@ -5,6 +5,22 @@
 Quick catch-up for Claude (or future me) picking this repo up on another device.
 Everything below is already merged to `main` unless it says otherwise.
 
+## Current state — sync 2026-10-27 (Kiro re-read after Claude's work)
+I came back to the repo and read Claude's notes + `main`. Short version: **Claude merged my Level 3 work (PR #27), fixed 7 security issues it found in it, moved the API to Vercel, captured the deferred screenshots, built the v1-vs-Now changelog, added the logo, and moved all docs into this Wiki.** My old `level-3b-jira-autotune` branch (PR #26) is now ~22 commits behind `main` and is **superseded — close it unmerged.** State as of now:
+
+- **Deployment is Vercel-only.** Frontend + API both run in the one Vercel project (API under `/api`, PR #31). **Render is retired — ignore it in older notes.** Live site: `https://taskmatch-umber.vercel.app`.
+- **Level 3 is live on `main`** (GitHub + Jira import, matcher calibration + auto-tune), with Claude's hardening: `validate_weights()` replaced my `set_weights()`, `/approvals` is scoped per role, approvals are atomic, Jira host locked to `*.atlassian.net`.
+- **Still pending on the owner** (not code — must run by hand): run `integrations.sql`, `matcher_weights.sql`, `storage_avatars.sql` in Supabase; **change the demo password** (it leaked in an old public-repo commit, now removed from the file but still in git history); delete the seeded test rows (3 notifications + 1 approval).
+- **Deferred media is DONE** by Claude: bell/palette/approvals/settings shots (`images/bell-palette/`), and the v1-vs-Now changelog. The `prompt()` Complete box is also already gone (themed dialog shipped in #8).
+
+### What's next (agreed focus, rough value order)
+1. **Owner housekeeping** above (SQL, demo password, delete seeded rows, close PR #26).
+2. **Import status re-sync** — imported GitHub/Jira issues are a one-time snapshot; re-sync task status when the source issue closes (uses the `external_ref` already stored). Highest-value unstarted feature.
+3. **Email notifications** — the bell is in-app only; real email on assign/approval needs a provider (Resend, same as mylokalevent).
+4. **Matcher explainability in the UI** — show the per-factor breakdown of why a person ranked where they did.
+5. **Insights/reporting page** — completion rate, on-time %, workload per person, calibration trend (data already exists in audit + assignments).
+6. **Housekeeping**: split `taskmatch-api/main.py` into routers (do it when no branch is in flight); per-person capacity for the matcher (Level 2 leftover); clear the frontend `any`/lint debt.
+
 ## Why this file exists (the user's intent)
 The user (a product manager) develops TaskMatch 2.0 across **two assistants**: Kiro (me, in the Kiro Crew dashboard on this machine) and **Claude on another device**. Work flows both ways through GitHub. The user explicitly asked me to keep this file so that **when they switch back to Claude, Claude can catch up fast and then document and build on the work properly** — without re-deriving context or repeating steps. So treat this as the shared running log between the two agents: read it first, trust it over guesswork, and keep it current. When you (Claude) extend a feature here, update its section and tick the ROADMAP; when you hit a constraint, add it to the Challenges list. The goal is continuity across the hand-offs, and good documentation the PM can rely on.
 
